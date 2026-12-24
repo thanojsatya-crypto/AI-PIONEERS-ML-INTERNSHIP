@@ -1,0 +1,55 @@
+{
+  "regression_dataset_shape": [
+    442,
+    10
+  ],
+  "classification_dataset_shape": [
+    569,
+    30
+  ],
+  "regression_results": {
+    "Linear Regression": {
+      "MAE": 42.79,
+      "RMSE": 53.85,
+      "R2": 0.4526
+    },
+    "Decision Tree Regressor": {
+      "MAE": 45.94,
+      "RMSE": 59.38,
+      "R2": 0.3345
+    },
+    "Random Forest Regressor": {
+      "MAE": 44.38,
+      "RMSE": 54.72,
+      "R2": 0.4348
+    }
+  },
+  "classification_results": {
+    "Logistic Regression": {
+      "Accuracy": 0.9825,
+      "Precision": 0.9861,
+      "Recall": 0.9861,
+      "F1": 0.9861
+    },
+    "Decision Tree": {
+      "Accuracy": 0.9211,
+      "Precision": 0.9565,
+      "Recall": 0.9167,
+      "F1": 0.9362
+    },
+    "Random Forest": {
+      "Accuracy": 0.9561,
+      "Precision": 0.9589,
+      "Recall": 0.9722,
+      "F1": 0.9655
+    },
+    "KNN (k=5)": {
+      "Accuracy": 0.9561,
+      "Precision": 0.9589,
+      "Recall": 0.9722,
+      "F1": 0.9655
+    }
+  },
+  "best_regressor": "Linear Regression",
+  "best_classifier": "Logistic Regression"
+}

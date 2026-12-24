@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 230" width="820" height="230" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="820" height="230" fill="#f8fafc" rx="12" />
+  <text x="410" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Capstone ML Deployment Architecture — Loan Approval API</text>
+  <rect x="25" y="70" width="145" height="105" rx="8" fill="#1e293b" />
+  <text x="97" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="#38bdf8">1. Dataset</text>
+  <text x="97" y="130" text-anchor="middle" font-size="11" fill="#e2e8f0">800 Applications</text>
+  <text x="97" y="148" text-anchor="middle" font-size="10" fill="#94a3b8">CSV + 5 Features</text>
+
+  <line x1="170" y1="122" x2="205" y2="122" stroke="#0284c7" stroke-width="3" />
+  <rect x="205" y="70" width="165" height="105" rx="8" fill="#0f766e" />
+  <text x="287" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">2. ML Pipeline</text>
+  <text x="287" y="130" text-anchor="middle" font-size="11" fill="#ccfbf1">StandardScaler</text>
+  <text x="287" y="148" text-anchor="middle" font-size="11" fill="#ccfbf1">RandomForestClassifier</text>
+
+  <line x1="370" y1="122" x2="405" y2="122" stroke="#0284c7" stroke-width="3" />
+  <rect x="405" y="70" width="150" height="105" rx="8" fill="#b45309" />
+  <text x="480" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">3. Serialization</text>
+  <text x="480" y="130" text-anchor="middle" font-size="11" fill="#fef3c7">joblib.dump()</text>
+  <text x="480" y="148" text-anchor="middle" font-size="10" fill="#fde68a">model.joblib</text>
+
+  <line x1="555" y1="122" x2="590" y2="122" stroke="#0284c7" stroke-width="3" />
+  <rect x="590" y="70" width="205" height="105" rx="8" fill="#1d4ed8" />
+  <text x="692" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">4. Flask REST API</text>
+  <text x="692" y="130" text-anchor="middle" font-size="11" fill="#dbeafe">POST /predict · GET /health</text>
+  <text x="692" y="148" text-anchor="middle" font-size="10" fill="#bfdbfe">Web Form UI (GET /)</text>
+</svg>

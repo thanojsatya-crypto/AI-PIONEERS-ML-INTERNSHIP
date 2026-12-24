@@ -1,0 +1,47 @@
+{
+  "raw_shape": [
+    308,
+    5
+  ],
+  "cleaned_shape": [
+    300,
+    7
+  ],
+  "raw_missing": {
+    "area_sqft": 17,
+    "bedrooms": 10,
+    "house_age_yrs": 8,
+    "location": 12,
+    "price_usd": 0
+  },
+  "remaining_missing": 0,
+  "duplicates_removed": 8,
+  "outliers_clipped": 12,
+  "encoded_columns": [
+    "area_sqft",
+    "bedrooms",
+    "house_age_yrs",
+    "price_usd",
+    "location_Rural",
+    "location_Suburban",
+    "location_Urban"
+  ],
+  "target_correlations": {
+    "area_sqft": 0.6759,
+    "bedrooms": 0.3661,
+    "location_Urban": 0.3601,
+    "location_Suburban": -0.16,
+    "house_age_yrs": -0.2381,
+    "location_Rural": -0.2687
+  },
+  "selected_features": [
+    "area_sqft",
+    "bedrooms",
+    "location_Urban",
+    "location_Suburban",
+    "house_age_yrs",
+    "location_Rural"
+  ],
+  "price_mean": 288318.93,
+  "price_std": 66484.68
+}

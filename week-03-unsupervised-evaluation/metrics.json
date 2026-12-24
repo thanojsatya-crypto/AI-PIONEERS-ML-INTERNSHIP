@@ -1,0 +1,40 @@
+{
+  "wine_shape": [
+    178,
+    13
+  ],
+  "pca_explained_variance_2d": 0.5541,
+  "kmeans_silhouettes": {
+    "2": 0.2593,
+    "3": 0.2849,
+    "4": 0.2602,
+    "5": 0.2016,
+    "6": 0.2372,
+    "7": 0.2036
+  },
+  "kmeans_k3_ari": 0.8975,
+  "hierarchical_k3_ari": 0.7899,
+  "hierarchical_k3_silhouette": 0.2774,
+  "best_params": {
+    "max_depth": 4,
+    "n_estimators": 100
+  },
+  "best_cv_roc_auc": 0.9882,
+  "cv_accuracy_mean": 0.9516,
+  "cv_accuracy_std": 0.0237,
+  "test_roc_auc": 0.995,
+  "test_accuracy": 0.9561,
+  "test_precision_macro": 0.9551,
+  "test_recall_macro": 0.9504,
+  "test_f1_macro": 0.9526,
+  "confusion_matrix": [
+    [
+      39,
+      3
+    ],
+    [
+      2,
+      70
+    ]
+  ]
+}

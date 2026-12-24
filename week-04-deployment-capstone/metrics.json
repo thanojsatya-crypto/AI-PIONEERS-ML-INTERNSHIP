@@ -1,0 +1,37 @@
+{
+  "dataset_rows": 800,
+  "approval_rate": 0.595,
+  "features": [
+    "annual_income",
+    "credit_score",
+    "loan_amount",
+    "employment_years",
+    "debt_to_income"
+  ],
+  "accuracy": 0.8875,
+  "precision": 0.914,
+  "recall": 0.8947,
+  "f1_score": 0.9043,
+  "roc_auc": 0.9571,
+  "confusion_matrix": [
+    [
+      57,
+      8
+    ],
+    [
+      10,
+      85
+    ]
+  ],
+  "model_file": "model.joblib",
+  "model_size_kb": 2103.2,
+  "sample_input": {
+    "annual_income": 85000,
+    "credit_score": 740,
+    "loan_amount": 18000,
+    "employment_years": 6,
+    "debt_to_income": 0.22
+  },
+  "sample_prediction": "Approved",
+  "sample_approval_probability": 0.993
+}
